@@ -394,3 +394,8 @@ footer .foot-address+.foot-phone{margin-top:8px}
 .map-frame iframe{width:100%;height:100%;border:0;display:block}
 @media (max-width:900px){.find-grid{grid-template-columns:1fr;gap:28px}}
 .area-links{font-size:1.1rem;font-weight:600;margin:0}.area-links a{color:var(--ink);text-decoration-color:var(--accent);text-underline-offset:4px}
+/* homepage links (audit fix 3) + service page sections */
+.process-more+.process-more{margin-top:12px}
+.find-us .area-links-inline{margin:22px 0 0;color:var(--muted);line-height:1.7}
+.find-us .area-links-inline a{color:var(--ink);text-decoration-color:var(--accent);text-underline-offset:4px}
+.svc-one h2{font-size:1.35rem;margin:28px 0 4px}
